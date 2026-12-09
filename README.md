@@ -143,7 +143,7 @@ the default (`--predicates typed`) rather than just a toy.
 
 An external generator can be plugged in
 the same way to drive predicates and the workload — e.g.
-[SQLancer++](https://github.com/sqlancer-plus-plus/SQLancerPlusPlus). Any plugged-in generator must be deterministic: the same predicate or query, given the same row,
+[SQLancer++](https://github.com/suyZhong/SQLancerPlusPlus). Any plugged-in generator must be deterministic: the same predicate or query, given the same row,
 always answers the same way. Otherwise a row can silently fall out of every branch, or into two, and results in false positives.
 
 ## Adding an engine
